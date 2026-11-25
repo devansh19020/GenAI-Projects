@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qwell — Login</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast hidden">
+        <i id="toast-icon" class="fa-solid fa-circle-check"></i>
+        <span id="toast-message">Login successful! Welcome back.</span>
+    </div>
+
+    <!-- Main Container -->
+    <div class="login-wrapper">
+        <!-- Left / Visual Side -->
+        <div class="brand-side">
+            <div class="brand-glow"></div>
+            <div class="brand-content">
+                <div class="logo-mark">
+                    <div class="q-icon">Q</div>
+                    <span class="logo-text">Qwell</span>
+                </div>
+                <h1 class="brand-headline">Elevate your workspace experience.</h1>
+                <p class="brand-sub">Manage your projects, team collaboration, and workflow with unmatched clarity and speed.</p>
+                
+                <div class="testimonial-card">
+                    <p class="quote">"Qwell transformed how our team ships product updates. Clean, fast, and effortlessly modern."</p>
+                    <div class="author-info">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80" alt="Sarah Jenkins">
+                        <div>
+                            <h4>Sarah Jenkins</h4>
+                            <span>Product Lead at Velo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="brand-footer">
+                <span>© 2025 Qwell Technologies Inc.</span>
+                <div class="footer-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Support</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right / Form Side -->
+        <div class="form-side">
+            <div class="form-container">
+                <!-- Mobile Logo -->
+                <div class="mobile-logo">
+                    <div class="q-icon">Q</div>
+                    <span class="logo-text">Qwell</span>
+                </div>
+
+                <div class="form-header">
+                    <h2>Welcome back</h2>
+                    <p>Please enter your details to sign in.</p>
+                </div>
+
+                <!-- Social Logins -->
+                <div class="social-login">
+                    <button type="button" class="social-btn google-btn" id="google-login">
+                        <svg class="social-icon" viewBox="0 0 24 24"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.66-5.17 3.66-9.17z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.95H1.19v3.15C3.17 21.36 7.23 24 12 24z"/><path fill="#FBBC05" d="M5.28 14.25c-.25-.72-.38-1.49-.38-2.25s.13-1.53.38-2.25V6.6H1.19C.43 8.13 0 9.87 0 12s.43 3.87 1.19 5.4l4.09-3.15z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.23 0 3.17 2.64 1.19 6.6l4.09 3.15c.95-2.84 3.6-4.95 6.72-4.95z"/></svg>
+                        <span>Google</span>
+                    </button>
+                    <button type="button" class="social-btn github-btn" id="github-login">
+                        <svg class="social-icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                        <span>GitHub</span>
+                    </button>
+                </div>
+
+                <div class="divider">
+                    <span>or continue with email</span>
+                </div>
+
+                <!-- Login Form -->
+                <form id="login-form" novalidate>
+                    <div class="input-group">
+                        <label for="email">Email address</label>
+                        <div class="input-field-wrap">
+                            <span class="input-icon"><i class="fa-regular fa-envelope"></i></span>
+                            <input type="email" id="email" placeholder="name@company.com" required autocomplete="email">
+                        </div>
+                        <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                    </div>
+
+                    <div class="input-group">
+                        <div class="label-row">
+                            <label for="password">Password</label>
+                            <a href="#" class="forgot-link" id="forgot-password">Forgot password?</a>
+                        </div>
+                        <div class="input-field-wrap">
+                            <span class="input-icon"><i class="fa-regular fa-lock"></i></span>
+                            <input type="password" id="password" placeholder="••••••••••••" required autocomplete="current-password">
+                            <button type="button" class="toggle-password" id="toggle-password-btn" aria-label="Toggle password visibility">
+                                <i class="fa-regular fa-eye" id="eye-icon"></i>
+                            </button>
+                        </div>
+                        <span class="error-msg" id="password-error">Password must be at least 6 characters.</span>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="remember">
+                            <span class="checkbox-custom"></span>
+                            <span>Remember for 30 days</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" class="submit-btn" id="submit-btn">
+                        <span class="btn-text">Sign in</span>
+                        <div class="spinner hidden"></div>
+                    </button>
+                </form>
+
+                <div class="form-footer">
+                    <p>Don't have an account? <a href="#" id="signup-link">Create account</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Forgot Password Modal -->
+    <div id="modal-backdrop" class="modal-backdrop hidden">
+        <div class="modal">
+            <button class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-icon">
+                <i class="fa-regular fa-key"></i>
+            </div>
+            <h3>Reset password</h3>
+            <p>Enter your email address and we'll send you a link to reset your password.</p>
+            
+            <form id="reset-form">
+                <div class="input-group">
+                    <div class="input-field-wrap">
+                        <span class="input-icon"><i class="fa-regular fa-envelope"></i></span>
+                        <input type="email" id="reset-email" placeholder="name@company.com" required>
+                    </div>
+                </div>
+                <button type="submit" class="submit-btn" id="reset-submit-btn">
+                    <span class="btn-text">Send reset link</span>
+                    <div class="spinner hidden"></div>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
